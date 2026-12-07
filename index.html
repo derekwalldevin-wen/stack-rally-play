@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
-<meta name="game-version" content="0.1.26">
+<meta name="game-version" content="0.1.27">
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
 		<title>机器人搭车赛</title>
@@ -110,10 +110,102 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
-		<script src="game-026.js"></script>
+		<script src="game-5d4e52b63bb8c5f3.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":122250456,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":117336872,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
+const rallyFiles={"boot": {"file": "boot-5a3a2caa97acf729.pck", "size": 71747068, "hash": "5a3a2caa97acf729e4340b88e2ac2bf989800a19cc9253ee958b8b6dc6015340", "parts": ["play-080251e5ef49c66c.bin", "play-8e1882de59dd87b0.bin", "play-9c14481975ffc6d2.bin"]}, "journal_beichen": {"file": "journal_beichen-eee978db384a6699.pck", "size": 1437572, "hash": "eee978db384a669941ba4ba20b84b756a2fce2cd35056301902ebbda43233b28"}, "beichen_win": {"file": "beichen_win-496c43d070025406.pck", "size": 3351116, "hash": "496c43d0700254063e63ca787a9ef93c6ac8e8925104e4afffcc0f08277ec7d9"}, "beichen_loss": {"file": "beichen_loss-e49a7bf9c9ca021e.pck", "size": 2651504, "hash": "e49a7bf9c9ca021e197337949257b2b493d538e775bace8fc88a400b3d214a2f"}, "journal_echo": {"file": "journal_echo-179057e499200d7f.pck", "size": 1652924, "hash": "179057e499200d7f6124052b49c9d945faf0322be31a4e2f17b135c18cd2ee34"}, "echo_win": {"file": "echo_win-9567c90ea6645e7a.pck", "size": 3200932, "hash": "9567c90ea6645e7a6848ffa0a8b3b74cbf3d8fff30dbe216542abb0d499c5e8c"}, "echo_loss": {"file": "echo_loss-55ea5a5e50cc5b77.pck", "size": 917488, "hash": "55ea5a5e50cc5b77da0542086509cadb78468e6406f3c1b6e65d0280aaf03666"}, "journal_moyi": {"file": "journal_moyi-f318f6daf3e3bdd2.pck", "size": 1716524, "hash": "f318f6daf3e3bdd2b8b39d40ae2526626f619151769c746d883001572af75f87"}, "moyi_win": {"file": "moyi_win-e9548658e44d9adf.pck", "size": 3042708, "hash": "e9548658e44d9adfc47e5c8b536cb52f3bdca96723ca41d38441cdbb4bf68cea"}, "moyi_loss": {"file": "moyi_loss-203f19ab6ca3cd70.pck", "size": 2647556, "hash": "203f19ab6ca3cd70d420a2e661f3b99f5f0972ed914bc8d61294b3f3784185ec"}, "journal_qingya": {"file": "journal_qingya-1f3ed17d0920286c.pck", "size": 1272256, "hash": "1f3ed17d0920286c96a097c215e87acbf534241b842326ed3615410fc886d9df"}, "qingya_win": {"file": "qingya_win-cd49d74f6d294d41.pck", "size": 1677012, "hash": "cd49d74f6d294d41e8515ca5b8c00216268987e84fdea71e66d451ea2b743459"}, "qingya_loss": {"file": "qingya_loss-514d18308c40ca4f.pck", "size": 1246388, "hash": "514d18308c40ca4fe460fbb87df781820c9e9fa9549495445725c829e5f4eb73"}, "journal_rivet": {"file": "journal_rivet-1a8646e3bbac55c8.pck", "size": 1323436, "hash": "1a8646e3bbac55c824cb6691b191b1e76db920457bee8ec9dd66712e76113d5b"}, "rivet_win": {"file": "rivet_win-a716c2732ed2937e.pck", "size": 2953988, "hash": "a716c2732ed2937eebcf07a241064c6786261c8f7b93888b5d9e982de67322cb"}, "rivet_loss": {"file": "rivet_loss-d39fc1c436027452.pck", "size": 2921944, "hash": "d39fc1c436027452451c95c526e252313cb88ba4b86502b3b36ed85d1d2c4a63"}, "journal_xiaoman": {"file": "journal_xiaoman-c21917d15ba5c741.pck", "size": 1370068, "hash": "c21917d15ba5c74185bdc086c4a3653b5d3e6ec14352053d71faf527f0c8d917"}, "xiaoman_win": {"file": "xiaoman_win-151014b4b3ee7915.pck", "size": 3088748, "hash": "151014b4b3ee7915aa7a7e105fecaf5e9fc2c166abc07d21f905053d8666c617"}, "xiaoman_loss": {"file": "xiaoman_loss-ae99094cc0be1daf.pck", "size": 2479040, "hash": "ae99094cc0be1daf5905dda79ee07d9dad7a59174cdc053b605efbdce69afed1"}, "journal_yan": {"file": "journal_yan-9604a40e11ae2a5a.pck", "size": 1595372, "hash": "9604a40e11ae2a5ab28354e685dd95faa34b88aeb39df92145a77a909546ace6"}, "yan_win": {"file": "yan_win-19b9b2be022de25c.pck", "size": 1573576, "hash": "19b9b2be022de25ca73b432b9642eb47395c922aad71754568ba196339c6c8f5"}, "yan_loss": {"file": "yan_loss-01d771e981afeb2d.pck", "size": 1027440, "hash": "01d771e981afeb2d85f43c2e93b324a8f6584652ee275a70f03e79a32f1c47f5"}, "closing": {"file": "closing-b1a9d3a3e22374fd.pck", "size": 2092728, "hash": "b1a9d3a3e22374fd182615eefedbe418580d3354ccb5777d2b6a3982b349a808"}, "opening": {"file": "opening-953f0594384d4573.pck", "size": 352152, "hash": "953f0594384d4573d9289ea677e680c0b27ed0c4e8e8c89cc6c8627ed3ab27d0"}};
+const wasmGzip="engine-fc74679e3b97f768.gz.bin";
+// Inserted into the exported HTML with its immutable build manifest.
+async function fetchCompressed(file, compressed) {
+    if (typeof DecompressionStream === 'function') {
+        try {
+            const response = await fetch(compressed, {cache:'force-cache'});
+            if (response.ok && response.body) return new Response(response.body.pipeThrough(new DecompressionStream('gzip')), {
+                headers: {'Content-Type': 'application/wasm'},
+            });
+        } catch { /* Use the original engine on mirrors that cannot serve gzip. */ }
+    }
+    return fetch(file);
+}
+window.rallyFetch = file => {
+    if (file.endsWith('index.wasm')) return fetchCompressed(file, wasmGzip);
+    if (file.endsWith(rallyFiles.boot.file)) {
+        return Promise.all(rallyFiles.boot.parts.map(async part => {
+            const response = await fetch(part, {cache:'force-cache'});
+            if (!response.ok) throw Error('HTTP '+response.status);
+            return response.blob();
+        })).then(parts=>new Response(new Blob(parts)));
+    }
+    return fetch(file);
+};
+
+const failedDownloads = new Set();
+async function download(group) {
+    const spec = rallyFiles[group];
+    const response = await fetch(spec.file, {cache:failedDownloads.has(group) ? 'reload' : 'force-cache'});
+    if (!response.ok) throw Error('HTTP '+response.status);
+    const buffer = await response.arrayBuffer();
+    if (buffer.byteLength !== spec.size) throw Error('Incomplete pack');
+    const hash = new Uint8Array(await crypto.subtle.digest('SHA-256', buffer));
+    if (Array.from(hash, n => n.toString(16).padStart(2,'0')).join('') !== spec.hash) throw Error('Pack checksum mismatch');
+    failedDownloads.delete(group);
+    return buffer;
+}
+let dialog, panel;
+function blockGameKeys(event) {
+    if (!panel.contains(event.target) || event.target===panel) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+    }
+}
+window.rallyPacks = {
+    request(group, lang, done) {
+        const en = lang === 'en';
+        dialog = document.createElement('div');
+        dialog.style.cssText = 'position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#061d2499';
+        panel = document.createElement('div');
+        panel.setAttribute('role','dialog');
+        panel.style.cssText = 'background:#113238;color:#ffe4a7;border:1px solid #b49157;border-radius:10px;padding:1.4rem;font:16px system-ui;text-align:center;';
+        const label = document.createElement('div');
+        label.setAttribute('role','status');
+        const retry = document.createElement('button'), back = document.createElement('button');
+        retry.textContent = en ? 'Retry' : '重试';
+        back.textContent = en ? 'Return' : '返回';
+        retry.style.margin = back.style.margin = '12px 5px 0';
+        panel.append(label,retry,back);
+        dialog.append(panel);
+        document.body.append(dialog);
+        document.addEventListener('keydown',blockGameKeys,true);
+        document.addEventListener('keyup',blockGameKeys,true);
+        const attempt = async () => {
+            retry.hidden = back.hidden = true;
+            label.textContent = en ? 'Loading game assets…' : '正在载入游戏素材…';
+            try {
+                const buffer = await download(group);
+                engine.copyToFS('/tmp/'+group+'.pck', buffer);
+                done(true);
+            } catch (error) {
+                failedDownloads.add(group);
+                console.warn('Loading '+group+' failed:', error.message);
+                label.textContent = en ? 'Download interrupted.' : '素材下载中断。';
+                retry.hidden = back.hidden = false;
+                retry.focus();
+            }
+        };
+        retry.onclick = attempt;
+        back.onclick = () => done(false);
+        attempt();
+    },
+    finish() {
+        document.removeEventListener('keydown',blockGameKeys,true);
+        document.removeEventListener('keyup',blockGameKeys,true);
+        dialog.remove();
+        document.querySelector('canvas')?.focus();
+    },
+};
+
+GODOT_CONFIG.mainPack=rallyFiles.boot.file; GODOT_CONFIG.fileSizes[rallyFiles.boot.file]=rallyFiles.boot.size;
 const engine = new Engine(GODOT_CONFIG);
 
 (function () {
